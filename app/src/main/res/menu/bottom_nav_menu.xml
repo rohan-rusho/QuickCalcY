@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_discount"
+        android:icon="@android:drawable/ic_menu_myplaces"
+        android:title="Discount" />
+    <item
+        android:id="@+id/nav_tips"
+        android:icon="@android:drawable/ic_dialog_dialer"
+        android:title="Tips" />
+    <item
+        android:id="@+id/nav_units"
+        android:icon="@android:drawable/ic_menu_sort_by_size"
+        android:title="Units" />
+    <item
+        android:id="@+id/nav_average"
+        android:icon="@android:drawable/ic_menu_add"
+        android:title="Average" />
+    <item
+        android:id="@+id/nav_powers"
+        android:icon="@android:drawable/ic_menu_upload"
+        android:title="Powers" />
+    <item
+        android:id="@+id/nav_ratios"
+        android:icon="@android:drawable/ic_menu_share"
+        android:title="Ratios" />
+</menu>
